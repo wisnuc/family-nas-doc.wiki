@@ -1,10 +1,11 @@
 # F-NAS Tech Detail Design
 V0.9
 2016-04-22
-  
-### 系统架构 
 
-* 主要数据结构
+
+##系统架构 
+
+##主要数据结构
 
 * 用户
 ```
@@ -18,8 +19,7 @@ WSUser
 }
 ```
 
-## NAS
-
+* NAS
 WSNASDes
 ```
 {
@@ -29,8 +29,9 @@ WSNASDes
 	.......
 }
 ```
-* 媒体文件：
 
+* 媒体文件：
+```
 WSMediaFile
 {
  	TYPE;	// 0: photo; 1 Video
@@ -43,8 +44,10 @@ WSMediaFile
 	{
 	}
 }
+```
 
-•	相册
+* 相册
+```
 WSAlbum
 {
 	AlbumID;
@@ -55,7 +58,10 @@ WSAlbum
 	CoverPhotoHashID;
 	MediaFileSetPoint;
 }
-•	评论
+```
+
+* 评论
+```
 Comment
 {
 	ID;
@@ -65,18 +71,20 @@ Comment
 	HostMediaFileHashID;   // The file to be commented;
 	CreateTime;
 }
+```
 
-•	通知
+* 通知
+```
 Notification
 {
 	Type;
 }
+```
+
+##传输协议
 
 
-•	传输协议
-
-
-•	通知类型：
+##通知类型：
 
 公开照片有新评论
 有他人的新公开照片
@@ -84,5 +92,4 @@ NAS设备通知（例如：磁盘满）
 连接状态变化
 
 
-•	版本规划
-
+##版本规划

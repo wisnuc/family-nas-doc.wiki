@@ -1,12 +1,13 @@
-F-NAS Tech Detail Design
+# F-NAS Tech Detail Design
 V0.9
 2016-04-22
   
+### 系统架构 
 
-•	系统架构 
+* 主要数据结构
 
-•	主要数据结构
-•	用户
+* 用户
+```
 WSUser
 {
 	UserID;
@@ -15,17 +16,21 @@ WSUser
 	PortraitImageID;
 	Email;
 }
+```
 
-•	NAS 
+## NAS
+
 WSNASDes
+```
 {
 	DeviceSN;
 	HDA;
 	DeviceName;
 	.......
 }
+```
+* 媒体文件：
 
-•	媒体文件：
 WSMediaFile
 {
  	TYPE;	// 0: photo; 1 Video

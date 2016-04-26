@@ -52,13 +52,15 @@ WSMediaFile
 ```
 WSAlbum
 {
-	AlbumID;
-	Name;
-	Description;
-	CreateTime;
-	Owner;
-	CoverPhotoHashID;
-	MediaFileSetPoint;
+	AlbumID: UUID;
+	Name: VARCHAR(200);
+	Description: VARCHAR(1000);
+	CreateTime: DATETIME;  // UTC Time
+	Owner: UUID; // UserID
+	CoverPhotoHashID: SHA256; // 
+	MediaFileSetPoint:
+        [ PhotoHashID: SHA256;
+        ]
 }
 ```
 

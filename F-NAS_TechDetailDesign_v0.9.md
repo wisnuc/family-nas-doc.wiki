@@ -48,6 +48,20 @@ WSMediaFile
 }
 ```
 
+* DOCUMENT
+```
+{
+    UUID;
+    Owner;     // server generated
+    Previous;  // server generated for version control
+    TimeStamp; // server generated
+    Kind;  // Photo or Album ( boolean expression );
+    Permission; //
+    Content Array;
+}
+```
+
+
 * 相册
 ```
 WSAlbum

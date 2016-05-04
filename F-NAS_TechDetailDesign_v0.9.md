@@ -56,7 +56,8 @@ WSMediaFile
     creator,     // UUID ( server generate )
 
     permission, // object
-    kind: string 
+    doctype: string 
+    version: string
     contents : [
       {
         creator: uuid
@@ -73,6 +74,8 @@ WSMediaFile
         kind; // 'text' or 'audio'
         hostdigest ; // digest of the media u commented
         data[];
+        createtime:
+        userid:
       },
       {
        ...

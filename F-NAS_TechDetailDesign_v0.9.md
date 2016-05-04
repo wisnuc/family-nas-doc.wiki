@@ -73,7 +73,11 @@ WSMediaFile
         kind; // 'text' or 'audio'
         hostdigest ; // digest of the media u commented
         data[];
-      }
+      },
+      {
+       ...
+      },
+      ...
     ]
     
     createTime : server generated

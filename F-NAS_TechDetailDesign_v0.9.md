@@ -1,6 +1,6 @@
 # F-NAS Tech Detail Design
 
-V0.9
+V1.0
 
 2016-04-22
 
@@ -69,19 +69,7 @@ WSMediaFile
       },
       ...
     ],
-    comments: [
-      {
-        kind; // 'text' or 'audio'
-        hostdigest ; // digest of the media u commented
-        data[];
-        createtime:
-        userid:
-      },
-      {
-       ...
-      },
-      ...
-    ]
+    comments: [ ] // see comment definition blow
     
     createTime : server generated
     lastModifiedTime: server generated
@@ -107,14 +95,15 @@ WSAlbum
 
 * 评论
 ```
-Comment
+comment
 {
-	ID;
-	Type;// 0 : Like; 1 Text 
-	Sender;   // who send this comment
-	Receiver; 
-	HostMediaFileHashID;   // The file to be commented;
-	CreateTime;
+	id;
+	type,// 'Like' or 'Text' , 'voice' 
+	sender,   // who send this comment
+	receiver, 
+	hostmediafilehashid,   // The file to be commented;
+	createtime,
+        data[]
 }
 ```
 

@@ -48,16 +48,36 @@ WSMediaFile
 }
 ```
 
-* DOCUMENT
+* WSDocument (structure of Sharing )
 ```
 {
-    UUID;
-    Owner;     // server generated
-    Previous;  // server generated for version control
-    TimeStamp; // server generated
-    Kind;  // Photo or Album ( boolean expression );
-    Permission; //
-    Content Array;
+    uuid,      // UUID ( server generate )
+    digest,    // SHA-256 for version control ( server generate )
+    creator,     // UUID ( server generate )
+
+    permission, // object
+    kind: string 
+    contents : [
+      {
+        creator: uuid
+        kind: 'media' or ...
+        digest: (for media)
+      },
+      {
+       ...
+      },
+      ...
+    ],
+    comments: [
+      {
+        Kind; // 0:text; 1: audio
+        HostID; // ID of the photo u commented
+        data[];
+      }
+    ]
+    
+    createTime : server generated
+    lastModifiedTime: server generated
 }
 ```
 

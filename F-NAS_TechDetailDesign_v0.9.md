@@ -70,8 +70,8 @@ WSMediaFile
     ],
     comments: [
       {
-        Kind; // 0:text; 1: audio
-        HostID; // ID of the photo u commented
+        kind; // 'text' or 'audio'
+        hostdigest ; // digest of the media u commented
         data[];
       }
     ]

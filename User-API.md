@@ -1,7 +1,7 @@
-* 用户
+# 
 
 HDA has owners [1..n]
-HDA has one and only one library, for storing synced camera roll (photo).
+-HDA has one and only one library, for storing synced camera roll (photo).
 
 HDA has corresponding descriptive information, such as phone model.
 

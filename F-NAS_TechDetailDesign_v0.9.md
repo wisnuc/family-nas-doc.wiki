@@ -7,10 +7,51 @@ V1.0
 
 ##系统架构 
 
+----------------------
+ user   | PhotoLink... (app layer based on Document API)
+        |-------------
+        | Document API (abstract layer, implement collection, permission, for social)
+        |-------------
+        | Media        (unified content access layer)
+        |-------------
+        | File         (file system backed file/folder layer)
+----------------------
+
 ##主要数据结构
 
 * 用户
 ```
+GET /users HTTP 1.1 (May ?x=1&y=2...)
+Header: Accept, application/json
+Return:
+{
+    
+}
+
+status code: 200 success
+             3xx bad parameter
+             4xx ???
+             500 internal error (client may retry or may not retry)
+
+Create new user
+POST /users
+Header: Accept, application/json
+Authorized (admin required)
+{
+    username: xxxx
+    password: xxxx (plain text, don't) 
+}
+
+Return:
+{
+    UUID:
+    username:
+}
+
+status code: 200
+             500
+
+
 WSUser
 {
 	UserID;

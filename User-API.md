@@ -65,7 +65,7 @@ Auth: HUA
 POST /??? 
 Auth: HUA
 {
-    label: string (optional)
+    username: string (optional)
     (optional)
 }
 

@@ -37,7 +37,7 @@ Supposing user **U** created a share **S**, with a media set {m<sub>1</sub>, m<s
 
 Each atomic media-view authorization can be defined as:
 
-`auth = (m<sub>x</sub>, v<sub>y</sub>, S)`
+auth = (m<sub>x</sub>, v<sub>y</sub>, S)
 
 in which m is a media, v is viewer, and S is the share (and hence, the creator U)
 
@@ -45,7 +45,7 @@ Each share action will create a collection of atomic media-view authorization, i
 
 Similarly, each atomic media-comment-view authorization can be defined as:
 
-`auth = f(m<sub>x</sub>, v<sub>y1</sub>, v<sub>y2</sub>, S)` 
+auth = f(m<sub>x</sub>, v<sub>y1</sub>, v<sub>y2</sub>, S)
 
 
 

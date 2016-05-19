@@ -73,6 +73,48 @@ If a medium file has comments from a set of users, denoting this set as **C**, a
 
 the union set of C and U.
 
+# Media Comments API
+
+Media Comments API can be simply extended on Media API. see Media API
+
+# Media Share
+
+```
+{
+   _id: mongo document id/key
+*  creator: UUID # creator's uuid
+*  maintainers: [] # uuid list
+*  viewers: [] # uuid list
+
+*  album: bool # true or false, default false, for album true
+   sticky: bool # reserved field, default false
+   archived: bool # used for delete, default false
+   tags: [] # string list, not used now, default empty   
+
+*  contents: [ #
+     {
+*       creator: UUID,
+*       type: 'media',
+*       digest: xxxxx,
+        ctime: # create time
+     }
+   ]
+   
+   mtime: # last modified time
+}
+```
+
+Field with * must be provided when posting. _id, ctime and mtime are generated from server. Each time user post, the server replys:
+```
+{
+  UUID: xxxx
+  share: {
+    ...
+  }
+}
+```
+
+The share includes full doc.
 
 
 

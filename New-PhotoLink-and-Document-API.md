@@ -47,6 +47,33 @@ Similarly, each atomic media-comment-view authorization can be defined as:
 
 auth = f(m<sub>x</sub>, v<sub>y1</sub>, v<sub>y2</sub>, S)
 
+Theoretically, this will resulted in a huge amount of atomic m-c-v authorization when a share or album is created, but in reality, the above two indices can be merged into one simple table.
+
+# Authorization Index Table/Collection
+
+```
+{
+  media: 'xxxx', # media file digest
+  viewer: [], # viewer list, include creator; for album, include all viewer and maintainer, dedup
+  creator: UUID, # creator uuid
+  share: UUID, # share uuid
+}
+```
+
+To determine if a user can view a medium, query the table to find if at least one record, whose viewer list contains the user. If yes, he can view it. If no, he cannot.
+
+To determine if a user can view a certain users comment on a specific medium: 
+
+1. query the table to find **ALL** record whose viewer list contains the user
+2. merge all records' viewer list, dedup
+
+The resulted list is the users whose comments on the given medium can be viewed by the user. Or vice versa, who can view this user's comments on this medium.
+
+If a medium file has comments from a set of users, denoting this set as **C**, and above result as set **U**, then the final user set, whose comments on this medium file can be viewed by the user will be:
+
+the union set of C and U.
+
+
 
 
 

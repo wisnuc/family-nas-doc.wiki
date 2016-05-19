@@ -1,7 +1,5 @@
 something new and fantastic
 
-something new and fantastic
-
 # Concept
 
 **User**
@@ -35,8 +33,7 @@ Each time, a user creates a share, either by the action of sharing one or more m
 
 These can be defined in this way:
 
-Supposing user `U` created a share `S`, with a media set `{m1, m2, ...mm}`
-
+Supposing user **U** created a share **S**, with a media set {<sub>1</sub>, m<sub>2</sub>, ...m<sub>n</sub>}, and viewer set {v<sub>1</sub>, v<sub>2</sub>, ...v<sub>n</sub>}
 
 
 

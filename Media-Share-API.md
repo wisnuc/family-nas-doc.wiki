@@ -116,6 +116,10 @@ Field with * must be provided when posting. _id, ctime and mtime are generated f
 
 The share includes full doc.
 
+```
+GET /mediashare/[shareUUID]/content?creator=xxxx&type=xxxx&digest=xxxx
+```
+
 
 
 

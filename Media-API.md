@@ -28,3 +28,17 @@ GET /media/[digest]?type=thumbs&width=xxx&height=xxx
 maximum (4096)
 
 ```
+
+This query get all comments user can view on this media.
+```
+GET /media/[digest]?type=comments
+
+example results:
+[
+  {
+    creator: UUID,
+    dateTime: xxxx (TBD),
+    text: STRING
+  }
+]
+```

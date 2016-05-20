@@ -191,6 +191,16 @@ reply
 }
 ```
 
+get owner set
+```
+GET /mediashare/UUID # UUID = user UUID
+reply
+[
+  'xxxxx',#  digest
+  ...
+]
+```
+
 # POST
 
 create new

@@ -202,6 +202,14 @@ POST /mediashare
 {
   ...
 }
+
+reply
+{
+  UUID:
+  latest: {
+    <document>
+  }
+}
 ```
 
 update existing
@@ -209,6 +217,11 @@ update existing
 POST /mediashare/UUID
 {
   ...
+}
+
+reply:
+{
+  <document>
 }
 ```
 

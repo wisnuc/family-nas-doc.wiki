@@ -84,18 +84,27 @@ Media Comments API can be simply extended on Media API. see Media API
 # SHARE document in mongo
 {
   UUID: xxxx  # Share UUID
-  versions: [
+  
+  items: [
     ... # mongo _id / version
   ]
-  latest: # _id of latest doc
-  mtime: # mtime of latest doc
+  
+  latestKey: # _id of latest items
+
+  album: bool
+  sticky: bool
+  archived: bool # archived bit of latest items
+  tags: [STRING] 
+
+  mtime: # mtime of latest items
 }
 
 # single version
 {
    _id: mongo document id/key, used as version
 
-   version: xxxx
+   docVersion: xxxx
+
 *  creator: UUID # creator's uuid
 *  maintainers: [] # uuid list
 *  viewers: [] # uuid list

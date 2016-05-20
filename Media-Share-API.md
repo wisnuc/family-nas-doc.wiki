@@ -79,9 +79,23 @@ Media Comments API can be simply extended on Media API. see Media API
 
 # Media Share Document Format
 
+
 ```
+# SHARE document in mongo
 {
-   _id: mongo document id/key
+  UUID: xxxx  # Share UUID
+  versions: [
+    ... # mongo _id / version
+  ]
+  latest: # _id of latest doc
+  mtime: # mtime of latest doc
+}
+
+# single version
+{
+   _id: mongo document id/key, used as version
+
+   version: xxxx
 *  creator: UUID # creator's uuid
 *  maintainers: [] # uuid list
 *  viewers: [] # uuid list
@@ -108,7 +122,7 @@ Field with * must be provided when posting. _id, ctime and mtime are generated f
 ```
 {
   UUID: xxxx
-  share: {
+  latest: {
     ...
   }
 }
@@ -124,24 +138,31 @@ GET /mediashare/
 
 return all media shares a user is creator, maintainer, or viewer
 
+
+```
+GET /mediashare?versionOnly=true&after=xxxx
+
+[
+  {
+    UUID: xxxx, 
+    latest:xxxx # _id key
+  },
+  {
+    ...
+  }
+]
+```
+
 ```
 POST /mediashare
 {
-  ...
+  UUID: xxxx,
+  update: {
+    ...
+  }
 }
 ```
 
-create a new media share
-
-```
-GET /mediashare/UUID
-```
-
-retrieve a specific media share
-
-```
-GET /mediashare/[shareUUID]/content?creator=xxxx&type=xxxx&digest=xxxx
-```
 
 
 

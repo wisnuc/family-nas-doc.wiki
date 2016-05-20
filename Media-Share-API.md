@@ -177,8 +177,18 @@ reply:
 query string: after=[UTC_TIME]
 ```
 GET /mediashare?after=[UTC_TIME]
-GET /mediashare?format=shot&after=[UTC_TIME]
+GET /mediashare?format=key&after=[UTC_TIME]
 reply a set of result with mtime after given UTC_TIME
+```
+
+get single share
+```
+GET /mediashare/UUID
+
+reply
+{
+  document
+}
 ```
 
 # POST

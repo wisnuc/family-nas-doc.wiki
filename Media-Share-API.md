@@ -132,20 +132,52 @@ The share includes full doc.
 
 # Get 
 
+retrieve all media shares a user can view.
 ```
-GET /mediashare/
+GET /mediashare
+
+Reply
+[
+  {
+    UUID: xxxx,
+    latest: { # the latest version of share document
+      ....
+    },
+  },
+  {
+    ...
+  },
+  ...  
+]
 ```
 
-return all media shares a user is creator, maintainer, or viewer
+query string: format (valid value: short)
+```
+Get /mediashare?format=short
 
+reply:
+[
+  {
+    UUID: xxxx,
+    latestKey: _id
+  },
+  ...
+]
+```
+
+query string: after=[UTC_TIME]
+```
+GET /mediashare?after=[UTC_TIME]
+GET /mediashare?format=shot&after=[UTC_TIME]
+reply a set of result with mtime after given UTC_TIME
+```
 
 ```
 GET /mediashare?versionOnly=true&after=xxxx
-
 [
   {
     UUID: xxxx, 
-    latest:xxxx # _id key
+    latest: xxxx # _id key
   },
   {
     ...
@@ -162,7 +194,6 @@ POST /mediashare
   }
 }
 ```
-
 
 
 

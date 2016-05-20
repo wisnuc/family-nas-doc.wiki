@@ -185,15 +185,24 @@ GET /mediashare?versionOnly=true&after=xxxx
 ]
 ```
 
+# POST
+
+create new
 ```
 POST /mediashare
 {
-  UUID: xxxx,
-  update: {
-    ...
-  }
+  ...
 }
 ```
+
+update existing
+```
+POST /mediashare/UUID
+{
+  ...
+}
+```
+
 
 
 

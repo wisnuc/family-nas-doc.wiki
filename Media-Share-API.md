@@ -160,15 +160,15 @@ Reply
 ]
 ```
 
-query string: format (valid value: short)
+query string: format (valid value: key)
 ```
-Get /mediashare?format=short
+Get /mediashare?format=key
 
 reply:
 [
   {
     UUID: xxxx,
-    latestKey: _id
+    key: _id
   },
   ...
 ]
@@ -179,19 +179,6 @@ query string: after=[UTC_TIME]
 GET /mediashare?after=[UTC_TIME]
 GET /mediashare?format=shot&after=[UTC_TIME]
 reply a set of result with mtime after given UTC_TIME
-```
-
-```
-GET /mediashare?versionOnly=true&after=xxxx
-[
-  {
-    UUID: xxxx, 
-    latest: xxxx # _id key
-  },
-  {
-    ...
-  }
-]
 ```
 
 # POST

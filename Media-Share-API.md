@@ -77,7 +77,7 @@ the union set of C and U.
 
 Media Comments API can be simply extended on Media API. see Media API
 
-# Media Share
+# Media Share Document Format
 
 ```
 {
@@ -115,6 +115,29 @@ Field with * must be provided when posting. _id, ctime and mtime are generated f
 ```
 
 The share includes full doc.
+
+# Get 
+
+```
+GET /mediashare/
+```
+
+return all media shares a user is creator, maintainer, or viewer
+
+```
+POST /mediashare
+{
+  ...
+}
+```
+
+create a new media share
+
+```
+GET /mediashare/UUID
+```
+
+retrieve a specific media share
 
 ```
 GET /mediashare/[shareUUID]/content?creator=xxxx&type=xxxx&digest=xxxx

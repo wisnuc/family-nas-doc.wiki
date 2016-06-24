@@ -1,3 +1,5 @@
+# Discarded @Jun 03 2016
+
 Document is designed to be:
 
 1. holder of a collection of lower layer content, such as media, or file.
